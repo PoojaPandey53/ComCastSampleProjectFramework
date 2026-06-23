@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-18T15:45:45 IST" name="Default suite" finished-at="2026-06-18T15:45:45 IST" duration-ms="43">
+    <groups>
+    </groups>
+    <test started-at="2026-06-18T15:45:45 IST" name="Default test" finished-at="2026-06-18T15:45:45 IST" duration-ms="43">
+      <class name="ContactsTest.CreateContctsTest">
+        <test-method signature="createContacts()[pri:0, instance:ContactsTest.CreateContctsTest@2b662a77]" started-at="2026-06-18T15:45:45 IST" name="createContacts" finished-at="2026-06-18T15:45:45 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContacts -->
+        <test-method signature="createContactswithNumber()[pri:0, instance:ContactsTest.CreateContctsTest@2b662a77]" started-at="2026-06-18T15:45:45 IST" name="createContactswithNumber" finished-at="2026-06-18T15:45:45 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContactswithNumber -->
+        <test-method signature="createContactswithOrg()[pri:0, instance:ContactsTest.CreateContctsTest@2b662a77]" started-at="2026-06-18T15:45:45 IST" name="createContactswithOrg" finished-at="2026-06-18T15:45:45 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContactswithOrg -->
+      </class> <!-- ContactsTest.CreateContctsTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
